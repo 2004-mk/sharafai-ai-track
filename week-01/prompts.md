@@ -263,4 +263,4 @@ assert FullTimeEmployee('Ahmad', 160).calculate_salary() == 4500
 assert PartTimeEmployee('Sarah', 80).calculate_salary() == 1600
 assert FullTimeEmployee('Omar', 150).calculate_salary() == 4250
 assert ContractEmployee('Ali', 100).calculate_salary() == 3000
-الخلاصة: هندسة الأوامر عملية تكرارية: تحديد المتطلبات، تجربة الأمر، تقييم الرد، ثم تعديل الأمر والتحقق من النتيجة. وقد اكتمل التحقق البرمجي في هذه التجربة داخل المحادثة الحالية، دون ادعاء إجراء تجربة مستقلة إضافية في محادثة أخرى.
+
